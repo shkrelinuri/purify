@@ -1,0 +1,22 @@
+{
+  "tabs": {
+    "today": "Sot",
+    "journey": "Udhëtimi",
+    "protect": "Mbrojtja",
+    "settings": "Cilësimet"
+  },
+  "today": {
+    "struggling": "Po më shtyn tani",
+    "intention": "Synimi i sotëm",
+    "checkin": "Kontrollimi i sonte",
+    "challenge": "Sfida e sotme",
+    "reminder": "Kujtesa e sotme",
+    "slipped": "U rrëzova"
+  },
+  "common": {
+    "continue": "Vazhdo",
+    "save": "Ruaj",
+    "cancel": "Anulo",
+    "reset": "Fillo nga fillimi"
+  }
+}

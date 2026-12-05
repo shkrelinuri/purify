@@ -1,0 +1,22 @@
+{
+  "tabs": {
+    "today": "Today",
+    "journey": "Journey",
+    "protect": "Protect",
+    "settings": "Settings"
+  },
+  "today": {
+    "struggling": "I'm struggling right now",
+    "intention": "Today's intention",
+    "checkin": "Tonight's check-in",
+    "challenge": "Today's challenge",
+    "reminder": "Today's reminder",
+    "slipped": "I slipped"
+  },
+  "common": {
+    "continue": "Continue",
+    "save": "Save",
+    "cancel": "Cancel",
+    "reset": "Reset"
+  }
+}
